@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0-android36.0</TargetFramework>
+    <SupportedOSPlatformVersion>26</SupportedOSPlatformVersion>
+    <OutputType>Exe</OutputType>
+    <RootNamespace>RivalMobile</RootNamespace>
+    <ApplicationId>com.rivalgame.nexus.dev</ApplicationId>
+    <ApplicationTitle>RIVAL Dev</ApplicationTitle>
+    <ApplicationDisplayVersion>0.3.0</ApplicationDisplayVersion>
+    <ApplicationVersion>6</ApplicationVersion>
+    <RuntimeIdentifier>android-arm64</RuntimeIdentifier>
+    <AndroidPackageFormats>apk</AndroidPackageFormats>
+    <EmbedAssembliesIntoApk>true</EmbedAssembliesIntoApk>
+    <RunAOTCompilation>false</RunAOTCompilation>
+    <AndroidSdkBuildToolsVersion>35.0.0</AndroidSdkBuildToolsVersion>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../Assets/_RIVAL/Scripts/Simulation/*.cs" Link="Simulation/%(Filename)%(Extension)" />
+    <Compile Include="../Assets/_RIVAL/Scripts/View/*.cs" Link="View/%(Filename)%(Extension)" />
+  </ItemGroup>
+</Project>

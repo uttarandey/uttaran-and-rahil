@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <OutputType>Exe</OutputType>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../../Assets/_RIVAL/Scripts/Simulation/*.cs" />
+    <Compile Include="../../Assets/_RIVAL/Scripts/View/*.cs" />
+    <Compile Include="../../Assets/_RIVAL/Tests/EditMode/BattleTests.cs" />
+    <Compile Include="../Tests.cs" />
+    <Compile Include="SteeringTests.cs" />
+    <Compile Include="LobbyTests.cs" />
+    <Compile Include="RivalTests.cs" />
+    <Compile Include="FirstDuelTests.cs" />
+  </ItemGroup>
+</Project>

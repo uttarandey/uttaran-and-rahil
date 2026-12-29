@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net48</TargetFramework>
+    <OutputType>WinExe</OutputType>
+    <AssemblyName>RIVAL</AssemblyName>
+    <Product>RIVAL Nexus playtest</Product>
+    <Version>0.3.0</Version>
+    <UseWindowsForms>true</UseWindowsForms>
+    <LangVersion>latest</LangVersion>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../../Assets/_RIVAL/Scripts/Simulation/*.cs" />
+    <Compile Include="../../Assets/_RIVAL/Scripts/View/*.cs" />
+    <Compile Include="../Desktop.cs" />
+  </ItemGroup>
+</Project>

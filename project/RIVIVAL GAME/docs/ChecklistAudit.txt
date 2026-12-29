@@ -1,0 +1,19 @@
+﻿PASS Economy, boosts, 36 mirrored roster/lane combinations, hand rotation and caps
+PASS Ownership transfer, target selection, healing, removal, sniper bonus, EMP refresh and expiry
+PASS Focus fire, real and empty history displays, final boost indicator and selection reset
+PASS Victory, defeat and timed draw with both Home and Rematch, using controlled board fixtures
+PASS Insufficient energy, repeat drop, pause/resume, cooldown and abandonment
+PASS Ten completed openings, immediate duplicate suppression, history reload, recovery notice and safe fallback
+north fresh: 300 matches, north 100, player W/L/D 0/300/0, mean 53.37s, timer 0, 20s damage-free 0
+north history: 300 matches, north 242, player W/L/D 0/300/0, mean 55.45s, timer 0, 20s damage-free 0
+center fresh: 300 matches, north 100, player W/L/D 0/300/0, mean 47.65s, timer 0, 20s damage-free 0
+center history: 300 matches, north 242, player W/L/D 0/300/0, mean 46.58s, timer 0, 20s damage-free 0
+rotate fresh: 300 matches, north 100, player W/L/D 0/300/0, mean 52.55s, timer 0, 20s damage-free 0
+rotate history: 300 matches, north 242, player W/L/D 0/300/0, mean 49.35s, timer 0, 20s damage-free 0
+south fresh: 300 matches, north 100, player W/L/D 0/300/0, mean 53.49s, timer 0, 20s damage-free 0
+south history: 300 matches, north 242, player W/L/D 0/300/0, mean 50.85s, timer 0, 20s damage-free 0
+advance fresh: 300 matches, north 100, player W/L/D 8/292/0, mean 48.48s, timer 0, 20s damage-free 0
+advance history: 300 matches, north 242, player W/L/D 2/298/0, mean 47.72s, timer 0, 20s damage-free 0
+hold fresh: 300 matches, north 100, player W/L/D 2/298/0, mean 64.63s, timer 1, 20s damage-free 0
+hold history: 300 matches, north 242, player W/L/D 0/300/0, mean 55.22s, timer 0, 20s damage-free 0
+PASS 3600 scenarios replayed with identical per-tick actor and deployment observations. 216 evidence-backed north recaps in 600 checks.

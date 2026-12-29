@@ -1,0 +1,58 @@
+﻿Playtest 0.3.0 / P09 / 2026-12-18
+Tools/FreeAndroid.ps1 (standalone suite and Android build)
+PASS AtomicDeck
+PASS PauseAndAbandon
+PASS EnergyTiming
+PASS NodeIncome
+PASS ContestedCapture
+PASS TimerAndScore
+PASS SimultaneousCoreDeath
+PASS HeroLifecycle
+North openings in 300 seeds: fresh 100, history 242
+PASS OpeningBias
+PASS SaveAndRecovery
+PASS FullBattles
+PASS FloatingOriginAndPrecision
+PASS ScreenAlignedSteeringAndDash
+PASS NoDriftOrPointerTheft
+PASS SubTickStopAndReversal
+PASS ConsistentTravelAcrossRefreshRates
+PASS MigrateV1InventoryAndSettings
+PASS CancelInsufficientAndFailedPurchase
+PASS ExactlyOnceProgressAndPractice
+PASS CosmeticsPreserveBattle
+PASS SteeringAndMenuSettings
+PASS SharedFactsDecayAndIsolation
+PASS MigrateV2AndRejectImpossibleScouting
+Mirrored actor pairs 90 across all maps, lanes and unit types
+PASS EveryMapMirrorsMovementCombatAndEnergy
+PASS DelayedBoardAndLegalCosts
+PASS AutoAdvancesThroughUnlocks
+VEX-01 north /300 fresh 100 trained 252 higher counter score 300
+KRAIT north /300 fresh 100 trained 252 higher counter score 300
+BASTION north /300 fresh 100 trained 252 higher counter score 300
+NYX north /300 fresh 159 trained 269 higher counter score 300
+ORACLE north /300 fresh 67 trained 243 higher counter score 300
+PASS AllRivalsReactToStyle
+PASS GuideStepsSkipAndReplay
+PASS ContinuousHoldAllFields
+PASS DurableResultAcrossRelaunch
+PASS RecoverBeforeDuringAndAfterReplace
+PASS PauseAbandonAndInterruptedLoad
+PASS RetryAfterBlockedResultWrite
+PASS MigrateV3WithScouting
+34 passed, 0 failed
+Build succeeded.
+    0 Warning(s)
+    0 Error(s)
+9190940673B6834311D6B51175AB3350F92BBAD56C48064F4394230B7CB214B5  Builds/RIVAL-dev.apk
+CCA0E9962C66C77577F567DC4761D9D17213627C33A7B76A192031BFE1D34B06  Builds/RIVAL-Trial.apk
+Tools/CheckUnity.ps1
+Unity runtime, editor and test sources compiled against local assemblies.
+Tools/Test.ps1 passed 34 tests with 0 failures.
+Tools/Preview.ps1 -Smoke
+PASS   guide, start, deploy, move, dash, pause, resume, outcome, record, rematch, confirm quit, memory, battle art, profile, store, settings, armory, practice, five matchups, scouting, guided duel and debrief
+4070D6E07FC8376903CC6BC8E6A8AA05883926DB1EAECF9ED2AD7EEB055F06B5  Builds/RIVAL.exe
+Android OnePlus CPH2613 Android 16 2412x1080 / com.rivalgame.nexus.dev, versionCode 6 / 0.3.0, upgrade successful. Installed hash matched.
+Android test sandbox com.rivalgame.nexus.trial / 0.3.0, tutorial complete, warm pause, cold interruption, 3 finished games. Profile, openings and scouting identical after cold restart.
+See docs/P09.md for screenshots and test limitations.
